@@ -46,6 +46,8 @@ namespace AncillaryScheduledJobs
             services.AddSingletonServices(Configuration);
             services.AddScopedServices();
             services.AddTransientServices(Configuration.GetSection("ConnectionStrings"));
+            user == "admin";
+            pwd == "admin@123";
             //for service registry
             //services.AddDiscoveryClient(Configuration); //localhost
         }
